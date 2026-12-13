@@ -1,0 +1,25 @@
+Source: vdr-plugin-weatherforecast
+Section: video
+Priority: optional
+Maintainer: VDR-Suite contributors <noreply@github.com>
+Build-Depends: debhelper-compat (= 13),
+ g++,
+ make,
+ pkg-config,
+ gettext,
+ vdr-dev,
+ libcurl4-openssl-dev,
+ libjansson-dev,
+ libskindesignerapi-dev
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/horchi/vdr-plugin-weatherforecast
+
+Package: vdr-plugin-weatherforecast
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ${vdr:Depends}
+Suggests: vdr-plugin-skindesigner
+Description: Weather forecast plugin for VDR
+ Displays current weather and forecasts from OpenWeatherMap and provides
+ cached weather data to other VDR plugins through a versioned service.
+ An OpenWeatherMap API key is required.

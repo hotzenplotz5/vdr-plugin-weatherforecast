@@ -1,0 +1,10 @@
+Upstream: https://github.com/horchi/vdr-plugin-weatherforecast
+Original author: Louis Braun
+Maintainer of the OpenWeatherMap port: horchi
+Additional contributions: respective contributors
+
+The upstream README.md specifies the GNU General Public License,
+version 2 or (at your option) any later version. Existing copyright
+notices and any specific licensing terms in source files remain in effect.
+See COPYING in the source tree and /usr/share/common-licenses/GPL-2
+on Debian systems for the full license text.
