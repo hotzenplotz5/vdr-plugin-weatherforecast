@@ -18,3 +18,7 @@ package. The example arguments file is installed under /etc/vdr/conf.avail.
 The service interface for SuiteOSD and Suitebridge is documented in the
 upstream README.md and services.h. This packaging does not install a
 separate service, create a second weather cache, or change VDR permissions.
+
+The 0.3.2+suite2 test candidate adds the native GetConfig/SetConfig services
+from PR #2. The existing setup.conf key is preserved; no credentials are
+included in the package. Full native build and runtime verification are pending.

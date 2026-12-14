@@ -1,3 +1,11 @@
+vdr-plugin-weatherforecast (0.3.2+suite2) unstable; urgency=medium
+
+  * Integrate the native configuration service candidate from PR #2.
+  * Keep existing VDR setup, cache and ABI dependency; no automatic enablement.
+  * Candidate for local build and runtime testing, not an upstream release.
+
+ -- VDR-Suite contributors <noreply@github.com>  Mon, 14 Dec 2026 16:30:00 +0100
+
 vdr-plugin-weatherforecast (0.3.2+suite1) unstable; urgency=medium
 
   * Initial Debian packaging of upstream 0.3.2 for VDR-Suite.
