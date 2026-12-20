@@ -5,8 +5,8 @@ This is a "plugin" for the Video Disk Recorder (VDR).
 | | |
 |---|---|
 | Written by | Louis Braun <louis.braun@gmx.de> |
-| Maintained by | horchi (port to OpenWeatherMap) |
-| Latest version | <https://github.com/horchi/vdr-plugin-weatherforecast> |
+| Maintained by | hotzenplotz5 (port to OpenWeatherMap by horchi) |
+| Latest version | <https://github.com/hotzenplotz5/vdr-plugin-weatherforecast> |
 
 This is a clone of the original plugin (projects.vdr-developer.org, later
 github.com/vdr-projects). Since forecast.io (Dark Sky) does not exist anymore,
@@ -36,7 +36,7 @@ OpenWeatherMap data (current weather and the 5 day / 3 hour forecast).
 To download the plugin from the GIT repository, do a
 
 ```sh
-git clone https://github.com/horchi/vdr-plugin-weatherforecast.git
+git clone https://github.com/hotzenplotz5/vdr-plugin-weatherforecast.git
 ```
 
 Install the plugin depending on your used distribution.
