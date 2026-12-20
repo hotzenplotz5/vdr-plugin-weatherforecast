@@ -5,7 +5,7 @@
  *
  */
 
-#define _VERSION     "0.3.3"
+#define _VERSION     "0.3.4"
 #define VERSION_DATE "20.12.2026"
 
 #ifdef GIT_REV
@@ -16,6 +16,12 @@
 
 /*
  * --------------------------------------------
+
+2026-12-20: version 0.3.4 (hotzenplotz5)
+   - added:  versioned configuration read and update services for other plugins (PR #3)
+   - added:  persistent selective changes via VDR Setup.Save on the main thread
+   - change: credential-safe configuration snapshots and refresh/cache handling for changed sources
+   - tested: VDR 2.8.4 / ABI 14, Debian package build and live configuration read/write/restore
 
 2026-12-20: version 0.3.3 (horchi)
    - change: repository moved to hotzenplotz5 (https://github.com/hotzenplotz5/vdr-plugin-weatherforecast)

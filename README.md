@@ -188,5 +188,10 @@ c++ -std=c++11 -Wall -Wextra -pedantic tests/configservice_test.c -o /tmp/weathe
 /tmp/weatherforecast-config-test
 ```
 
-This test covers input validation only. A real VDR build and service/Setup.Save
-readback, worker refresh, and cache/coordinate acceptance remain separate.
+This test covers input validation only. The 0.3.4 source baseline was also
+built as a Debian package and tested on VDR 2.8.4 (plugin ABI 14). A live
+VDR-Suite bridge client verified forecast/configuration reads, a no-op update,
+an interval change persisted via VDR Setup.Save, interval restoration and
+preservation of the API key and other plugin settings. Live location/key
+replacement, worker refresh after a source change and cache/coordinate
+acceptance remain separate tests.

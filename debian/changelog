@@ -1,3 +1,15 @@
+vdr-plugin-weatherforecast (0.3.4+suite1) unstable; urgency=medium
+
+  * Package upstream weatherforecast 0.3.4, with the tested configuration
+    service implementation unchanged from 0.3.3+suite1.
+  * Native Debian package build and install on VDR 2.8.4 (ABI 14) passed.
+  * Live read, forecast, no-op update, interval persistence and restoration
+    passed; API key and other settings were preserved.
+  * Live location/key replacement and source-change refresh remain separate
+    acceptance tests. The final package revision still needs its own build.
+
+ -- VDR-Suite contributors <noreply@github.com>  Sun, 20 Dec 2026 21:04:33 +0100
+
 vdr-plugin-weatherforecast (0.3.3+suite1) unstable; urgency=medium
 
   * Update the package candidate to the transferred upstream 0.3.3 repository.
