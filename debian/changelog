@@ -1,3 +1,13 @@
+vdr-plugin-weatherforecast (0.3.3+suite1) unstable; urgency=medium
+
+  * Update the package candidate to the transferred upstream 0.3.3 repository.
+  * Include the merged native configuration services (PR #3).
+  * Retain the distribution VDR ABI dependency, existing cache and settings.
+  * Focused input contract and VDR 2.8.4 source compile/link passed;
+    native package build and live runtime verification remain pending.
+
+ -- VDR-Suite contributors <noreply@github.com>  Sun, 20 Dec 2026 11:35:00 +0100
+
 vdr-plugin-weatherforecast (0.3.2+suite2) unstable; urgency=medium
 
   * Integrate the native configuration service candidate from PR #2.

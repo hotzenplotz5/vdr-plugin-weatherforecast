@@ -5,8 +5,8 @@
  *
  */
 
-#define _VERSION     "0.3.2"
-#define VERSION_DATE "13.12.2026"
+#define _VERSION     "0.3.3"
+#define VERSION_DATE "20.12.2026"
 
 #ifdef GIT_REV
 #  define VERSION _VERSION "-GIT" GIT_REV
@@ -16,6 +16,9 @@
 
 /*
  * --------------------------------------------
+
+2026-12-20: version 0.3.3 (horchi)
+   - change: repository moved to hotzenplotz5 (https://github.com/hotzenplotz5/vdr-plugin-weatherforecast)
 
 2026-12-13: version 0.3.2 (horchi)
    - added:  service Weatherforecast-GetForecast-v1.0 for other plugins (PR #1 by hotzenplotz5)

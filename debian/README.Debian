@@ -19,6 +19,8 @@ The service interface for SuiteOSD and Suitebridge is documented in the
 upstream README.md and services.h. This packaging does not install a
 separate service, create a second weather cache, or change VDR permissions.
 
-The 0.3.2+suite2 test candidate adds the native GetConfig/SetConfig services
-from PR #2. The existing setup.conf key is preserved; no credentials are
-included in the package. Full native build and runtime verification are pending.
+The 0.3.3+suite1 test candidate includes the native GetConfig/SetConfig services
+merged in PR #3. The existing setup.conf key is preserved; no credentials are
+included in the package. The focused input test and plugin source compile/link
+against VDR 2.8.4 passed. Target distribution package build and live runtime
+verification remain pending.
